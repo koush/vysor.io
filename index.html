@@ -4,13 +4,13 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Vysor — Mirror and control your phone from your desktop</title>
-  <meta name="description" content="Vysor puts your iOS or Android device on your desktop. Mirror and control your phone from any browser, Windows, macOS, or Linux." />
+  <meta name="description" content="Vysor puts your iOS or Android device on your desktop. Mirror and control your phone from any browser, Windows, macOS, or Linux — and let AI agents automate real devices over MCP with Claude or ChatGPT." />
   <meta name="theme-color" content="#070a11" />
   <meta name="google-site-verification" content="NMNRE8QlDFmRd0I0WIY4eVyfE7SohaXJxJ73oGc-8fo" />
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Vysor — A window to your phone" />
-  <meta property="og:description" content="Mirror and control iOS or Android from your desktop or browser." />
+  <meta property="og:description" content="Mirror and control iOS or Android from your desktop or browser. Automate real devices with AI agents over MCP." />
   <meta property="og:image" content="/vysor-desktop-site.jpg" />
 
   <link rel="icon" href="/icon.ico" />
@@ -44,6 +44,7 @@
       <nav class="nav-links" id="navLinks" aria-label="Primary">
         <a href="#features">Features</a>
         <a href="#developers">Developers</a>
+        <a href="#mcp">MCP</a>
         <a href="#pricing">Pricing</a>
         <a href="https://docs.vysor.io/" target="_blank" rel="noopener">Support</a>
       </nav>
@@ -246,6 +247,68 @@
       </div>
     </section>
 
+    <section class="section" id="mcp">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">AI automation</span>
+          <h2>Give your AI agent<br /><span class="grad">a real phone.</span></h2>
+          <p class="section-sub">
+            Vysor runs one Model Context Protocol (MCP) server for all your devices,
+            so Claude, ChatGPT, or any other MCP client can list them, open one, and
+            screenshot, tap, swipe, type, and navigate a real iPhone or Android phone — no emulator.
+          </p>
+        </div>
+
+        <div class="mcp-grid">
+          <div class="mcp-copy reveal">
+            <h3>Connect an agent in three steps</h3>
+            <ol class="mcp-steps">
+              <li><span class="step-num">1</span><span>Open the Vysor desktop app.</span></li>
+              <li><span class="step-num">2</span><span>Copy the <strong>MCP Server</strong> URL from <strong>Preferences</strong>.</span></li>
+              <li><span class="step-num">3</span><span>Add it to Claude, ChatGPT, or any MCP client as a <strong>Streamable HTTP</strong> server.</span></li>
+            </ol>
+            <p class="mcp-use">
+              Use it for hands-off <strong>automations</strong>, <strong>agent testing</strong> and
+              regression runs, or to give the coding agent in your IDE a real device it can verify against.
+            </p>
+            <div class="dev-actions">
+              <a class="btn btn-primary" href="https://docs.vysor.io/manual/mcp" target="_blank" rel="noopener">MCP setup guide</a>
+              <a class="btn btn-ghost" href="javascript:openDownload()">Download for desktop</a>
+            </div>
+          </div>
+
+          <div class="dev-visual reveal">
+            <div class="code-window">
+              <div class="code-bar"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span><span class="code-file">mcp.json</span></div>
+              <pre><code>{
+  <span class="c-attr">"mcpServers"</span>: {
+    <span class="c-attr">"vysor"</span>: {
+      <span class="c-attr">"type"</span>: <span class="c-str">"http"</span>,
+      <span class="c-attr">"url"</span>: <span class="c-str">"http://127.0.0.1:PORT/SECRET/mcp"</span>
+    }
+  }
+}</code></pre>
+            </div>
+            <p class="code-note">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2" /><path d="M8 10.5V7.8a4 4 0 0 1 8 0v2.7" /></svg>
+              <span>One URL covers every device. It listens only while the Vysor desktop app is running, and Preferences can generate a new URL to revoke the old one. MCP automation is part of <a href="https://billing.v6.vysor.io/" target="_blank" rel="noopener">Vysor Pro</a> on the desktop app.</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="mcp-clients reveal">
+          <span class="platform-label">Works with</span>
+          <ul>
+            <li>Claude</li>
+            <li>Claude Code</li>
+            <li>ChatGPT</li>
+            <li>Cursor</li>
+            <li>&amp; any MCP client</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="pricing">
       <div class="container">
         <div class="section-head reveal">
@@ -360,6 +423,7 @@
         <h3>Resources</h3>
         <a href="https://docs.vysor.io/" target="_blank" rel="noopener">Support</a>
         <a href="https://docs.vysor.io/" target="_blank" rel="noopener">Documentation</a>
+        <a href="https://docs.vysor.io/manual/mcp" target="_blank" rel="noopener">AI automation (MCP)</a>
         <a href="https://discord.gg/gYkX5G52SU" target="_blank" rel="noopener">Discord</a>
         <a href="https://twitter.com/vysorapp" target="_blank" rel="noopener">Twitter</a>
       </div>
